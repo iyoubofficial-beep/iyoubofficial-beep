@@ -43,20 +43,20 @@ Senior software engineer with 7 years building and shipping full-stack web and A
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| **[AI Chat Assistant](https://github.com/iyoubofficial-beep/ai-chat-assistant)** | Full-stack streaming chat across OpenAI & Claude | Next.js · TypeScript · FastAPI |
-| **[RAG Document Q&A](https://github.com/iyoubofficial-beep/rag-document-qa)** | Retrieval-augmented document Q&A with citations | Python · OpenAI embeddings · vector search |
-| **[AI Support Assistant](https://github.com/iyoubofficial-beep/ai-support-assistant)** | AI customer-support reply drafter | FastAPI · React · TypeScript |
-| **[Full-Stack Task Manager](https://github.com/iyoubofficial-beep/fullstack-task-manager)** | JWT-auth CRUD application | React · Express · PostgreSQL · Docker |
-| **[Prompt Engineering Toolkit](https://github.com/iyoubofficial-beep/prompt-engineering-toolkit)** | Multi-model prompt runner + evaluators | Python CLI |
-| **[AI Content Generator](https://github.com/iyoubofficial-beep/ai-content-generator)** | Marketing / social content generator | Next.js · TypeScript · OpenAI |
+| **[AI Chat Assistant](https://github.com/ahmadayyoub-dev/ai-chat-assistant)** | Full-stack streaming chat across OpenAI & Claude | Next.js · TypeScript · FastAPI |
+| **[RAG Document Q&A](https://github.com/ahmadayyoub-dev/rag-document-qa)** | Retrieval-augmented document Q&A with citations | Python · OpenAI embeddings · vector search |
+| **[AI Support Assistant](https://github.com/ahmadayyoub-dev/ai-support-assistant)** | AI customer-support reply drafter | FastAPI · React · TypeScript |
+| **[Full-Stack Task Manager](https://github.com/ahmadayyoub-dev/fullstack-task-manager)** | JWT-auth CRUD application | React · Express · PostgreSQL · Docker |
+| **[Prompt Engineering Toolkit](https://github.com/ahmadayyoub-dev/prompt-engineering-toolkit)** | Multi-model prompt runner + evaluators | Python CLI |
+| **[AI Content Generator](https://github.com/ahmadayyoub-dev/ai-content-generator)** | Marketing / social content generator | Next.js · TypeScript · OpenAI |
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iyoubofficial-beep&show_icons=true&hide_border=true" alt="Ahmad Ayyoub's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iyoubofficial-beep&layout=compact&hide_border=true" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmadayyoub-dev&show_icons=true&hide_border=true" alt="Ahmad Ayyoub's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadayyoub-dev&layout=compact&hide_border=true" alt="Top languages" height="165" />
 </p>
 
 ---
